@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ahmed M. ElDardery
 
-<!--
-**AhmedMElDardery/AhmedMElDardery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter developer from Beni Suef, Egypt. I build cross-platform mobile apps with Flutter and Dart, from UI to Firebase backends and AI features. Open to internships, junior roles and freelance work.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Flutter / Dart**, Clean Architecture
+- **State management:** Riverpod, GetX, Provider
+- **Backend:** Firebase, REST APIs
+- **AI:** Google Gemini, ML Kit (OCR)
+
+## My CV
+
+https://ahmedmeldardery.github.io/professional-cv/
+
+## Contact
+
+- Email: ahmedeldarderiamed@gmail.com
+- GitHub: https://github.com/AhmedMElDardery
