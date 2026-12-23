@@ -1,19 +1,44 @@
-<svg width="900" height="14" viewBox="0 0 900 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="22" viewBox="0 0 900 22" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="beamGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02569B" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#54C5F8" stop-opacity="0.95"/>
-      <stop offset="65%" stop-color="#00D2B8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#02569B" stop-opacity="0"/>
+    <linearGradient id="trackBase" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02569B" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#54C5F8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00D2B8" stop-opacity="0.15"/>
     </linearGradient>
-    <clipPath id="trackClip">
-      <rect x="0" y="5" width="900" height="4" rx="2"/>
+    <linearGradient id="beamFwd" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#54C5F8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#54C5F8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00D2B8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamRev" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2B8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D2B8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="9" width="900" height="4" rx="2"/>
     </clipPath>
   </defs>
-  <rect x="0" y="5" width="900" height="4" rx="2" fill="#1E293B" fill-opacity="0.65"/>
-  <g clip-path="url(#trackClip)">
-    <rect x="-220" y="5" width="220" height="4" rx="2" fill="url(#beamGrad)">
-      <animate attributeName="x" values="-220;900" dur="3.4s" repeatCount="indefinite"/>
+
+  <rect x="0" y="9" width="900" height="4" rx="2" fill="url(#trackBase)"/>
+
+  <g clip-path="url(#divClip)">
+    <rect x="-240" y="9" width="240" height="4" rx="2" fill="url(#beamFwd)">
+      <animate attributeName="x" values="-240;900" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="9" width="240" height="4" rx="2" fill="url(#beamRev)">
+      <animate attributeName="x" values="900;-240" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
     </rect>
   </g>
+
+  <!-- Glowing Center Diamond & Side Sparkles -->
+  <polygon points="450,4 457,11 450,18 443,11" fill="#54C5F8">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="430" cy="11" r="2" fill="#00D2B8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="470" cy="11" r="2" fill="#00D2B8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
 </svg>

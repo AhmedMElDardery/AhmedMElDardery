@@ -23,7 +23,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### 👨‍💻 About Me
@@ -45,7 +45,7 @@
 - **Certifications & Training:** Flutter Certification Course · Front-End & UI/UX Summer Training (Higher Technological Institute, Beni Suef) · AICatalyst 2026 (EUI)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### ⚡ Flutter Hot Reload, Orbit & Clean Architecture
@@ -73,7 +73,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### 🛠️ Tech Stack, Icons & Flutter Ecosystem
@@ -153,7 +153,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### 📱 MediNear Live Feature Showcase & Projects
@@ -200,29 +200,35 @@
 </table>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### 🩺 Flutter Doctor & Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-doctor.svg?v=1" alt="Flutter Doctor Profile Diagnostics and Highlights" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-doctor.svg?v=2" alt="Flutter Doctor Profile Diagnostics and Highlights" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-snake-banner.svg?v=1" alt="GitHub Contribution Snake Arena" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake.svg?v=2" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/output/github-contribution-grid-snake-dark.svg?v=2" />
   </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=2" width="100%" alt="" />
 </div>
 
 ### 🚀 Let's Connect & Build

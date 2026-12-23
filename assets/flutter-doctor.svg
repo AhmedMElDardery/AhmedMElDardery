@@ -1,68 +1,91 @@
-<svg width="900" height="216" viewBox="0 0 900 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="224" viewBox="0 0 900 224" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="docBg" x1="0" y1="0" x2="900" y2="216" gradientUnits="userSpaceOnUse">
+    <linearGradient id="docBg" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090E1A"/>
       <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
+    <linearGradient id="docBorder" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#54C5F8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#00D2B8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#02569B" stop-opacity="0.55"/>
+    </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="898" height="214" rx="18" fill="url(#docBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="222" rx="18" fill="url(#docBg)" stroke="url(#docBorder)" stroke-width="1.5"/>
 
   <!-- Left Panel: Flutter Doctor Terminal -->
-  <rect x="20" y="16" width="546" height="184" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
-  <path d="M20 28 C20 21.4 25.4 16 32 16 H554 C560.6 16 566 21.4 566 28 V42 H20 Z" fill="#161B22"/>
-  <circle cx="38" cy="29" r="4.5" fill="#EF4444"/>
-  <circle cx="54" cy="29" r="4.5" fill="#F59E0B"/>
-  <circle cx="70" cy="29" r="4.5" fill="#10B981"/>
-  <text x="293" y="33" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">
+  <rect x="20" y="16" width="546" height="192" rx="13" fill="#0D1117" stroke="#334155" stroke-width="1.2"/>
+  <path d="M20 29 C20 21.8 25.8 16 33 16 H553 C560.2 16 566 21.8 566 29 V44 H20 Z" fill="#161B22"/>
+  <circle cx="38" cy="30" r="4.8" fill="#EF4444"/>
+  <circle cx="54" cy="30" r="4.8" fill="#F59E0B"/>
+  <circle cx="70" cy="30" r="4.8" fill="#10B981"/>
+  <text x="275" y="34" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">
     ahmed@flutter:~/medinear — flutter doctor
   </text>
+  <!-- Live SDK Pill in Header -->
+  <rect x="476" y="21" width="78" height="18" rx="9" fill="#082F49" stroke="#54C5F8" stroke-opacity="0.5"/>
+  <circle cx="487" cy="30" r="3" fill="#54C5F8">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="520" y="33.5" text-anchor="middle" fill="#BAE6FD" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="700">DART 3</text>
+
+  <!-- Subtle Animated Line Highlight Inside Terminal -->
+  <rect x="22" y="76" width="542" height="20" fill="#10B981" fill-opacity="0.06">
+    <animate attributeName="y" values="76;98;120;142;76" keyTimes="0;0.25;0.5;0.75;1" dur="6.4s" repeatCount="indefinite"/>
+  </rect>
 
   <g font-family="'Cascadia Code', Consolas, monospace" font-size="11.2">
-    <text x="34" y="64" fill="#94A3B8">
-      <tspan fill="#00D2B8">$</tspan> flutter doctor --profile
+    <text x="34" y="66" fill="#94A3B8">
+      <tspan fill="#00D2B8">$</tspan> flutter doctor --profile --security
     </text>
 
-    <text x="34" y="88" fill="#E2E8F0">
-      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></tspan> Flutter &amp; Dart · Clean Architecture · Material 3
+    <text x="34" y="90" fill="#E2E8F0">
+      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></tspan> Flutter &amp; Dart · Clean Architecture · Material 3
     </text>
-    <text x="34" y="110" fill="#E2E8F0">
-      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></tspan> Riverpod · Provider · GetX · GetIt · GoRouter
+    <text x="34" y="112" fill="#E2E8F0">
+      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.45s" repeatCount="indefinite"/></tspan> Riverpod · Provider · GetX · GetIt · GoRouter
     </text>
-    <text x="34" y="132" fill="#E2E8F0">
-      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="1s" repeatCount="indefinite"/></tspan> Firebase · Dio · Google Maps · ML Kit OCR · Pusher
+    <text x="34" y="134" fill="#E2E8F0">
+      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.9s" repeatCount="indefinite"/></tspan> Firebase · Dio · Google Maps · ML Kit OCR · Pusher
     </text>
-    <text x="34" y="154" fill="#E2E8F0">
-      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></tspan> Hive · Sqflite · Secure Storage · Gemini &amp; Groq AI
+    <text x="34" y="156" fill="#E2E8F0">
+      <tspan fill="#10B981">[✓]<animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.35s" repeatCount="indefinite"/></tspan> Hive · Sqflite · Secure Storage · Gemini &amp; Groq AI
     </text>
-    <text x="34" y="180" fill="#54C5F8" font-weight="700">
-      • No issues found! Ready for Flutter Mobile Roles <tspan>&#x258A;<animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></tspan>
+    <text x="34" y="184" fill="#54C5F8" font-weight="700">
+      • No issues found! Ready for Flutter Mobile Roles <tspan fill="#00D2B8">&#x258A;<animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/></tspan>
     </text>
   </g>
 
   <!-- Right Panel: Milestones & Recognition -->
-  <rect x="582" y="16" width="298" height="184" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
-  <text x="598" y="40" fill="#54C5F8" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">
-    HIGHLIGHTS &amp; EXPOSURE
+  <rect x="582" y="16" width="298" height="192" rx="13" fill="#0D1117" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="598" cy="36" r="4" fill="#FACC15">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="610" y="40" fill="#54C5F8" font-family="'Segoe UI', sans-serif" font-size="11.2" font-weight="800" letter-spacing="1.2">
+    HIGHLIGHTS &amp; RECOGNITION
   </text>
 
   <!-- Highlight 1 -->
-  <rect x="598" y="52" width="266" height="38" rx="8" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.3"/>
-  <circle cx="613" cy="71" r="4" fill="#54C5F8"/>
-  <text x="625" y="67" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Creativa Competition</text>
-  <text x="625" y="82" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">Digital Egypt Innovation Center · Beni Suef</text>
+  <rect x="596" y="54" width="270" height="42" rx="9" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.38"/>
+  <circle cx="612" cy="75" r="4.5" fill="#54C5F8">
+    <animate attributeName="r" values="4;6;4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="625" y="71" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Creativa Competition</text>
+  <text x="625" y="86" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">Digital Egypt Innovation Center · Beni Suef</text>
 
   <!-- Highlight 2 -->
-  <rect x="598" y="98" width="266" height="38" rx="8" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.3"/>
-  <circle cx="613" cy="117" r="4" fill="#00D2B8"/>
-  <text x="625" y="113" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">East Nile Technology Zone</text>
-  <text x="625" y="128" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">Startup Pitching, Pricing &amp; Product Strategy</text>
+  <rect x="596" y="104" width="270" height="42" rx="9" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.38"/>
+  <circle cx="612" cy="125" r="4.5" fill="#00D2B8">
+    <animate attributeName="r" values="4;6;4" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="625" y="121" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">East Nile Technology Zone</text>
+  <text x="625" y="136" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">Startup Pitching, Pricing &amp; Product Strategy</text>
 
   <!-- Highlight 3 -->
-  <rect x="598" y="144" width="266" height="42" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.3"/>
-  <circle cx="613" cy="165" r="4" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  <rect x="596" y="154" width="270" height="42" rx="9" fill="#0F172A" stroke="#10B981" stroke-opacity="0.38"/>
+  <circle cx="612" cy="175" r="4.5" fill="#10B981">
+    <animate attributeName="r" values="4;6;4" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="625" y="161" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Leadership &amp; Events</text>
-  <text x="625" y="177" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">MediNear · Rose Shop · Epic Hardware · AICatalyst</text>
+  <text x="625" y="171" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Leadership &amp; Events</text>
+  <text x="625" y="186" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10">MediNear · Rose Shop · Epic Hardware · AICatalyst</text>
 </svg>
