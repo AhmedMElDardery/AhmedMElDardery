@@ -1,0 +1,75 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aboutBg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="aboutBorder" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#54C5F8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00D2B8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#aboutBg)" stroke="url(#aboutBorder)" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <circle cx="34" cy="30" r="4" fill="#54C5F8">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="34" fill="#54C5F8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">
+    ABOUT ME · FLUTTER &amp; DART DEVELOPER
+  </text>
+
+  <!-- Clear Human-Readable Summary -->
+  <text x="28" y="60" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="500">
+    Flutter Developer from Beni Suef, Egypt building maintainable cross-platform mobile apps with Clean Architecture,
+  </text>
+  <text x="28" y="80" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="500">
+    scalable state management, real-time communication, location services, and bilingual Arabic / English (RTL &amp; LTR) UI.
+  </text>
+
+  <!-- Metric Card 1 -->
+  <g>
+    <rect x="28" y="98" width="268" height="66" rx="12" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.4" stroke-width="1.1"/>
+    <rect x="28" y="98" width="268" height="3" rx="1.5" fill="#54C5F8" fill-opacity="0.85"/>
+    <text x="44" y="128" fill="#54C5F8" font-family="'Segoe UI', sans-serif" font-size="21" font-weight="800">2+ Years</text>
+    <circle cx="276" cy="118" r="3.5" fill="#54C5F8">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="44" y="149" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">Flutter &amp; Dart Project Experience</text>
+  </g>
+
+  <!-- Metric Card 2 -->
+  <g>
+    <rect x="316" y="98" width="268" height="66" rx="12" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.4" stroke-width="1.1"/>
+    <rect x="316" y="98" width="268" height="3" rx="1.5" fill="#00D2B8" fill-opacity="0.85"/>
+    <text x="332" y="128" fill="#00D2B8" font-family="'Segoe UI', sans-serif" font-size="21" font-weight="800">4+ Years</text>
+    <circle cx="564" cy="118" r="3.5" fill="#00D2B8">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="332" y="149" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">Generative AI &amp; Prompt Engineering</text>
+  </g>
+
+  <!-- Metric Card 3 -->
+  <g>
+    <rect x="604" y="98" width="268" height="66" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.1"/>
+    <rect x="604" y="98" width="268" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.85"/>
+    <text x="620" y="128" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="21" font-weight="800">10 Months</text>
+    <circle cx="852" cy="118" r="3.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="620" y="149" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">MediNear Team Lead (3-Member Team)</text>
+  </g>
+
+  <!-- Bottom Availability & Education Strip -->
+  <rect x="28" y="176" width="844" height="28" rx="9" fill="#020617" fill-opacity="0.7" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="44" cy="190" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="56" y="194" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">
+    <tspan fill="#10B981">Open to:</tspan> Flutter Internships · Junior Mobile Roles · Freelance Apps
+  </text>
+  <text x="858" y="194" text-anchor="end" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">
+    B.Sc. Computer Systems (2022–2026) · Very Good 81.65%
+  </text>
+</svg>
