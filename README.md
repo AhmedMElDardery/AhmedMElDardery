@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-typing.svg?v=2" alt="Flutter & Dart Engineering Skills" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-typing.svg?v=3" alt="Flutter & Dart Engineering Skills" width="100%" />
 </div>
 
 <br/>
@@ -66,6 +66,12 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-arch.svg?v=2" alt="Flutter Clean Architecture & MediNear UI Preview" width="100%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-security-perf.svg?v=1" alt="Mobile Security, Auth Guard, and App Performance Optimization" width="100%" />
+</div>
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
@@ -119,6 +125,14 @@
 ![Sqflite](https://img.shields.io/badge/SQL_%2F_Sqflite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Secure Storage](https://img.shields.io/badge/Flutter_Secure_Storage-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzEwQjk4MSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNTlMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D)
 ![OneSignal](https://img.shields.io/badge/OneSignal_%26_Notifications-E54B4D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyMmEyIDIgMCAwIDAgMi0yaC00YTIgMiAwIDAgMCAyIDJ6bTYtNnYtNWMwLTMuMDctMS42NC01LjY0LTQuNS02LjMyVjRhMS41IDEuNSAwIDAgMC0zIDB2LjY4QzcuNjMgNS4zNiA2IDcuOTIgNiAxMXY1bC0yIDJ2MWgxNnYtMWwtMi0yeiIvPjwvc3ZnPg%3D%3D)
+
+**Security & App Performance**
+<br/>
+![Encrypted Token Vault](https://img.shields.io/badge/Encrypted_Token_Storage-052E16?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzEwQjk4MSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNTlMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D)
+![60fps Performance](https://img.shields.io/badge/Fast_Offline_Caching-082F49?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZBQ0MxNSI%2BPHBhdGggZD0iTTEzIDJMNCAxNGg2bC0xIDggOS0xMmgtNmwxLTh6Ii8%2BPC9zdmc%2B)
+![Scoped Rebuilds](https://img.shields.io/badge/Scoped_Riverpod_Rebuilds-0F172A?style=for-the-badge&logo=dart&logoColor=54C5F8)
+![Route & Permission Guards](https://img.shields.io/badge/Auth_%26_Route_Guards-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU0QzVGOCI%2BPHBhdGggZD0iTTE3IDNhMyAzIDAgMCAwLTIuODMgMkg5YTQgNCAwIDAgMCAwIDhoNmEyIDIgMCAxIDEgMCA0SDkuODNBMyAzIDAgMSAwIDkuODMgMTlIMTVhNCA0IDAgMCAwIDAtOEg5YTIgMiAwIDEgMSAwLTRoNS4xN0EzIDMgMCAxIDAgMTcgM3oiLz48L3N2Zz4%3D)
+![Material 3 Smooth UI](https://img.shields.io/badge/Smooth_60fps_UI-0F172A?style=for-the-badge&logo=flutter&logoColor=00D2B8)
 
 </div>
 
