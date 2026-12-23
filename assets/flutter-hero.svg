@@ -6,9 +6,9 @@
       <stop offset="100%" stop-color="#082F49"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#54C5F8" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#00D2B8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#02569B" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#54C5F8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#00D2B8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#02569B" stop-opacity="0.7"/>
     </linearGradient>
     <linearGradient id="nameGrad" x1="140" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#54C5F8"/>
@@ -29,12 +29,12 @@
       <stop offset="100%" stop-color="#02569B" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="flutterGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00D2B8" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#00D2B8" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#00D2B8" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="cardClip">
@@ -42,37 +42,55 @@
     </clipPath>
   </defs>
 
-  <!-- Card Background -->
   <rect x="1" y="1" width="898" height="258" rx="18" fill="url(#heroBg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
   <g clip-path="url(#cardClip)">
-    <!-- Subtle Blueprint Grid -->
+    <!-- Blueprint Grid -->
     <g stroke="#54C5F8" stroke-opacity="0.055" stroke-width="1">
       <path d="M90 0 V260 M180 0 V260 M270 0 V260 M360 0 V260 M450 0 V260 M540 0 V260 M630 0 V260 M720 0 V260 M810 0 V260"/>
       <path d="M0 52 H900 M0 104 H900 M0 156 H900 M0 208 H900"/>
     </g>
 
+    <!-- Floating Sparkle Particles -->
+    <g>
+      <circle cx="520" cy="240" r="2.2" fill="#54C5F8">
+        <animate attributeName="cy" values="245;18" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="585" cy="240" r="1.8" fill="#00D2B8">
+        <animate attributeName="cy" values="250;22" dur="6s" begin="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="6s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="852" cy="240" r="2.4" fill="#38BDF8">
+        <animate attributeName="cy" values="245;20" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="240" r="1.8" fill="#FACC15">
+        <animate attributeName="cy" values="248;28" dur="7.5s" begin="3.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="7.5s" begin="3.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
     <!-- Ambient Breathing Glows -->
-    <circle cx="735" cy="120" r="165" fill="url(#flutterGlow)">
-      <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" repeatCount="indefinite"/>
+    <circle cx="735" cy="122" r="168" fill="url(#flutterGlow)">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="150" cy="36" r="140" fill="url(#tealGlow)">
-      <animate attributeName="opacity" values="0.45;0.9;0.45" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.95;0.45" dur="5.2s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Animated Bottom Waves -->
     <g opacity="0.34">
       <path d="M0 218 C150 198 300 238 450 218 C600 198 750 238 900 218 C1050 198 1200 238 1350 218 C1500 198 1650 238 1800 218 V265 H0 Z" fill="#02569B">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="11s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="10.5s" repeatCount="indefinite"/>
       </path>
     </g>
-    <g opacity="0.18">
+    <g opacity="0.2">
       <path d="M0 228 C150 246 300 206 450 228 C600 246 750 206 900 228 C1050 246 1200 206 1350 228 C1500 246 1650 206 1800 228 V265 H0 Z" fill="#54C5F8">
-        <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="8.5s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="8s" repeatCount="indefinite"/>
       </path>
     </g>
 
-    <!-- Left Content -->
     <!-- Live Status Pill -->
     <rect x="44" y="30" width="382" height="28" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
     <circle cx="62" cy="44" r="4.5" fill="#10B981"/>
@@ -91,7 +109,7 @@
 
     <!-- Animated Shimmer Bar -->
     <rect x="44" y="114" width="260" height="3.5" rx="1.75" fill="url(#barGrad)">
-      <animate attributeName="width" values="180;280;180" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="180;288;180" dur="3.8s" repeatCount="indefinite"/>
     </rect>
 
     <!-- Subtitle -->
@@ -101,18 +119,15 @@
 
     <!-- Quick Highlights Pills -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">
-      <!-- Pill 1: Location -->
-      <rect x="44" y="162" width="144" height="26" rx="8" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <rect x="44" y="162" width="144" height="26" rx="8" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
       <path d="M59 170 C56.8 170 55 171.8 55 174 C55 177 59 181 59 181 C59 181 63 177 63 174 C63 171.8 61.2 170 59 170 Z M59 175.5 C58.2 175.5 57.5 174.8 57.5 174 C57.5 173.2 58.2 172.5 59 172.5 C59.8 172.5 60.5 173.2 60.5 174 C60.5 174.8 59.8 175.5 59 175.5 Z" fill="#54C5F8"/>
       <text x="70" y="179" fill="#E2E8F0">Beni Suef, Egypt</text>
 
-      <!-- Pill 2: Flutter Exp -->
-      <rect x="198" y="162" width="154" height="26" rx="8" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <rect x="198" y="162" width="154" height="26" rx="8" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
       <circle cx="212" cy="175" r="4" fill="#00D2B8"/>
       <text x="222" y="179" fill="#E2E8F0">2+ Yrs Flutter &amp; Dart</text>
 
-      <!-- Pill 3: Gen AI -->
-      <rect x="362" y="162" width="156" height="26" rx="8" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+      <rect x="362" y="162" width="156" height="26" rx="8" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
       <polygon points="376,169 380,175 376,181 372,175" fill="#38BDF8"/>
       <text x="387" y="179" fill="#E2E8F0">4+ Yrs Gen-AI &amp; OCR</text>
     </g>
@@ -126,50 +141,53 @@
     <g>
       <!-- Outer Rotating Dashed Orbit -->
       <g>
-        <circle cx="735" cy="122" r="92" stroke="#54C5F8" stroke-width="1.5" stroke-dasharray="7 9" stroke-opacity="0.38"/>
-        <circle cx="735" cy="30" r="4.5" fill="#54C5F8"/>
-        <circle cx="827" cy="122" r="3.5" fill="#00D2B8"/>
-        <circle cx="643" cy="122" r="3" fill="#38BDF8"/>
-        <animateTransform attributeName="transform" type="rotate" from="0 735 122" to="360 735 122" dur="22s" repeatCount="indefinite"/>
+        <circle cx="735" cy="122" r="94" stroke="#54C5F8" stroke-width="1.5" stroke-dasharray="7 9" stroke-opacity="0.4"/>
+        <circle cx="735" cy="28" r="4.5" fill="#54C5F8"/>
+        <circle cx="829" cy="122" r="3.5" fill="#00D2B8"/>
+        <circle cx="641" cy="122" r="3.5" fill="#38BDF8"/>
+        <circle cx="735" cy="216" r="3" fill="#FACC15"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 735 122" to="360 735 122" dur="20s" repeatCount="indefinite"/>
       </g>
 
       <!-- Inner Counter-Rotating Orbit -->
       <g>
-        <circle cx="735" cy="122" r="68" stroke="#00D2B8" stroke-width="1.2" stroke-dasharray="3 7" stroke-opacity="0.45"/>
+        <circle cx="735" cy="122" r="68" stroke="#00D2B8" stroke-width="1.3" stroke-dasharray="3 7" stroke-opacity="0.5"/>
         <circle cx="735" cy="190" r="4" fill="#00D2B8"/>
-        <animateTransform attributeName="transform" type="rotate" from="360 735 122" to="0 735 122" dur="15s" repeatCount="indefinite"/>
+        <circle cx="735" cy="54" r="3.5" fill="#54C5F8"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 735 122" to="0 735 122" dur="13s" repeatCount="indefinite"/>
       </g>
 
       <!-- Floating Official-Geometry Flutter Logo -->
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0,-6;0,6;0,-6" dur="3.6s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,-6;0,6;0,-6" dur="3.4s" repeatCount="indefinite"/>
         <g transform="translate(697, 74) scale(0.49)">
-          <!-- Top diagonal bar -->
           <path d="M95.3 0 L0 95.3 L29.4 124.7 L154.1 0 Z" fill="#54C5F8"/>
-          <!-- Middle diagonal bar -->
           <path d="M95.3 87.9 L44.1 139.1 L73.5 168.5 L154.1 87.9 Z" fill="#54C5F8"/>
-          <!-- Center fold diamond -->
           <path d="M73.5 168.5 L102.9 139.1 L73.5 109.7 L44.1 139.1 Z" fill="#29B6F6"/>
-          <!-- Bottom right foot -->
           <path d="M73.5 168.5 L102.9 139.1 L154.1 190.3 L95.3 190.3 Z" fill="url(#flutterFoot)"/>
-          <!-- Subtle crease shadow -->
           <path d="M73.5 168.5 L117.1 153.3 L102.9 139.1 Z" fill="url(#flutterShadow)"/>
         </g>
       </g>
 
-      <!-- Floating Dart Diamond Pill -->
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,4;0,-5;0,4" dur="4.2s" repeatCount="indefinite"/>
-        <rect x="786" y="170" width="76" height="24" rx="12" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.65" stroke-width="1"/>
-        <polygon points="798,182 804,176 810,182 804,188" fill="#00D2B8"/>
-        <text x="815" y="186" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">DART 3</text>
-      </g>
-
-      <!-- Floating Flutter Tag Pill -->
+      <!-- Floating Pills -->
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,-4;0,5;0,-4" dur="3.9s" repeatCount="indefinite"/>
-        <rect x="606" y="54" width="84" height="24" rx="12" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.65" stroke-width="1"/>
-        <text x="619" y="70" fill="#54C5F8" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700">&lt;Widget/&gt;</text>
+        <rect x="602" y="48" width="88" height="24" rx="12" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.7" stroke-width="1"/>
+        <text x="615" y="64" fill="#54C5F8" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700">&lt;Widget/&gt;</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,4;0,-5;0,4" dur="4.1s" repeatCount="indefinite"/>
+        <rect x="786" y="172" width="78" height="24" rx="12" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.7" stroke-width="1"/>
+        <polygon points="798,184 804,178 810,184 804,190" fill="#00D2B8"/>
+        <text x="815" y="188" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700">DART 3</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,3;0,-4;0,3" dur="3.7s" repeatCount="indefinite"/>
+        <rect x="794" y="46" width="82" height="22" rx="11" fill="#0F172A" stroke="#FACC15" stroke-opacity="0.65" stroke-width="1"/>
+        <polygon points="807,51 801,58 805,58 804,63 811,56 807,56" fill="#FACC15"/>
+        <text x="816" y="61" fill="#FEF08A" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">HOT RELOAD</text>
       </g>
     </g>
   </g>
