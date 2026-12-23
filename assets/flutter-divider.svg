@@ -1,0 +1,19 @@
+<svg width="900" height="14" viewBox="0 0 900 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02569B" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#54C5F8" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#00D2B8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#02569B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="trackClip">
+      <rect x="0" y="5" width="900" height="4" rx="2"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="5" width="900" height="4" rx="2" fill="#1E293B" fill-opacity="0.65"/>
+  <g clip-path="url(#trackClip)">
+    <rect x="-220" y="5" width="220" height="4" rx="2" fill="url(#beamGrad)">
+      <animate attributeName="x" values="-220;900" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
