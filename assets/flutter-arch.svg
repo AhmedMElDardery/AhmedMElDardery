@@ -1,0 +1,116 @@
+<svg width="900" height="252" viewBox="0 0 900 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="900" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="phoneBar" x1="667" y1="34" x2="839" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02569B"/>
+      <stop offset="100%" stop-color="#0175C2"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <path id="flowPathDown" d="M 318 78 L 318 192"/>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="250" rx="18" fill="url(#archBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Section Title -->
+  <text x="32" y="34" fill="#54C5F8" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">
+    CLEAN ARCHITECTURE &amp; FLUTTER ENGINEERING FLOW
+  </text>
+
+  <!-- Vertical Connector Spine -->
+  <line x1="318" y1="78" x2="318" y2="192" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Animated Data Flow Pulses along Spine -->
+  <circle r="4" fill="#54C5F8">
+    <animateMotion dur="2.4s" repeatCount="indefinite">
+      <mpath href="#flowPathDown"/>
+    </animateMotion>
+  </circle>
+  <circle r="3.5" fill="#00D2B8">
+    <animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite">
+      <mpath href="#flowPathDown"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Layer 1: Presentation -->
+  <g>
+    <rect x="32" y="48" width="572" height="52" rx="12" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="44" y="61" width="118" height="26" rx="7" fill="#02569B" fill-opacity="0.55" stroke="#54C5F8" stroke-opacity="0.5"/>
+    <text x="103" y="78" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">PRESENTATION</text>
+    <text x="176" y="71" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Flutter · Material 3 · Responsive Bilingual RTL/LTR UI</text>
+    <text x="176" y="89" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2">Riverpod · Provider / ChangeNotifier · GetX · GoRouter</text>
+  </g>
+
+  <!-- Layer 2: Domain -->
+  <g>
+    <rect x="32" y="112" width="572" height="52" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="44" y="125" width="118" height="26" rx="7" fill="#0369A1" fill-opacity="0.5" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="103" y="142" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">DOMAIN &amp; DI</text>
+    <text x="176" y="135" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Clean Architecture · Feature-First · Separation of Concerns</text>
+    <text x="176" y="153" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2">UseCases · Entities · Repository Contracts · GetIt DI</text>
+  </g>
+
+  <!-- Layer 3: Data & Mobile Services -->
+  <g>
+    <rect x="32" y="176" width="572" height="56" rx="12" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="44" y="191" width="118" height="26" rx="7" fill="#0F766E" fill-opacity="0.45" stroke="#00D2B8" stroke-opacity="0.5"/>
+    <text x="103" y="208" text-anchor="middle" fill="#CCFBF1" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">DATA &amp; MOBILE</text>
+    <text x="176" y="199" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">APIs · Local Persistence · Maps · OCR · Real-Time &amp; AI</text>
+    <text x="176" y="217" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="10">Dio · Firebase · Hive · Sqflite · Maps · ML Kit · Gemini/Groq · Pusher</text>
+  </g>
+
+  <!-- Right Side: Animated Flutter Smartphone Preview -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-3;0,3;0,-3" dur="4s" repeatCount="indefinite"/>
+    <!-- Phone Frame -->
+    <rect x="652" y="16" width="204" height="220" rx="24" fill="#020617" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.8"/>
+    <!-- Speaker Notch -->
+    <rect x="726" y="23" width="56" height="5" rx="2.5" fill="#1E293B"/>
+
+    <!-- Screen -->
+    <rect x="664" y="34" width="180" height="186" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- App Bar -->
+    <path d="M664 48 C664 40 670 34 678 34 H830 C838 34 844 40 844 48 V64 H664 Z" fill="url(#phoneBar)"/>
+    <text x="676" y="53" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">MediNear · Flutter</text>
+    <circle cx="828" cy="49" r="3.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Map Widget Card -->
+    <rect x="674" y="72" width="160" height="54" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <path d="M684 114 Q725 84 762 104 T824 88" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+    <!-- Pulsing GPS Marker -->
+    <circle cx="756" cy="98" r="5" fill="#54C5F8"/>
+    <circle cx="756" cy="98" r="5" fill="none" stroke="#54C5F8" stroke-width="1.5">
+      <animate attributeName="r" values="5;16" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="682" y="86" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="9" font-weight="600">NEARBY PHARMACY MAP</text>
+
+    <!-- OCR + AI Card -->
+    <rect x="674" y="133" width="160" height="32" rx="8" fill="#0F172A" stroke="#00D2B8" stroke-opacity="0.4"/>
+    <circle cx="689" cy="149" r="6" fill="#00D2B8" fill-opacity="0.2" stroke="#00D2B8"/>
+    <text x="701" y="147" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">ML Kit OCR + Gemini AI</text>
+    <rect x="701" y="152" width="118" height="4" rx="2" fill="#1E293B"/>
+    <rect x="701" y="152" width="60" height="4" rx="2" fill="#00D2B8">
+      <animate attributeName="width" values="30;118;30" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Real-Time Chat Card -->
+    <rect x="674" y="171" width="160" height="28" rx="8" fill="#0F172A" stroke="#54C5F8" stroke-opacity="0.35"/>
+    <text x="684" y="189" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Pusher Live Chat · Alarms</text>
+    <circle cx="820" cy="185" r="3" fill="#54C5F8">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Home Indicator -->
+    <rect x="728" y="224" width="52" height="3.5" rx="1.75" fill="#475569"/>
+  </g>
+</svg>
