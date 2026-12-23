@@ -66,6 +66,12 @@
 ### Tech Stack & Flutter Ecosystem
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-skills.svg?v=1" alt="Flutter & Dart Engineering Matrix" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,react,redux,nodejs,figma,html,css,js" alt="Tech Stack Icons" />
 </div>
 
@@ -154,17 +160,10 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### GitHub Analytics & Activity
+### Flutter Doctor & Contribution Snake
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AhmedMElDardery&show_icons=true&bg_color=0B1120&border_color=1E293B&title_color=54C5F8&icon_color=00D2B8&text_color=E2E8F0&border_radius=14" alt="Ahmed M. ElDardery GitHub Stats"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedMElDardery&layout=compact&bg_color=0B1120&border_color=1E293B&title_color=54C5F8&text_color=E2E8F0&border_radius=14" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AhmedMElDardery&background=0B1120&border=1E293B&stroke=1E293B&ring=54C5F8&fire=00D2B8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=54C5F8&sideLabels=CBD5E1&dates=94A3B8&border_radius=14" alt="GitHub Streak"/>
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-doctor.svg?v=1" alt="Flutter Doctor Profile Diagnostics and Highlights" width="100%" />
 </div>
 
 <br/>
