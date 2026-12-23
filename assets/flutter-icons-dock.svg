@@ -1,0 +1,121 @@
+<svg width="900" height="148" viewBox="0 0 900 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dockBg" x1="0" y1="0" x2="900" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="146" rx="18" fill="url(#dockBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <circle cx="28" cy="22" r="3.5" fill="#54C5F8">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="26" fill="#54C5F8" font-family="'Segoe UI', sans-serif" font-size="10.8" font-weight="800" letter-spacing="1.4">
+    ANIMATED FLUTTER &amp; MOBILE ICON DOCK
+  </text>
+
+  <!-- 1. Flutter -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+    <rect x="26" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#54C5F8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(50, 54) scale(0.17)">
+      <path d="M95.3 0 L0 95.3 L29.4 124.7 L154.1 0 Z" fill="#54C5F8"/>
+      <path d="M95.3 87.9 L44.1 139.1 L73.5 168.5 L154.1 87.9 Z" fill="#54C5F8"/>
+      <path d="M73.5 168.5 L102.9 139.1 L73.5 109.7 L44.1 139.1 Z" fill="#29B6F6"/>
+      <path d="M73.5 168.5 L102.9 139.1 L154.1 190.3 L95.3 190.3 Z" fill="#027DFD"/>
+    </g>
+    <text x="63" y="114" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Flutter</text>
+  </g>
+
+  <!-- 2. Dart -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="0.25s" repeatCount="indefinite"/>
+    <rect x="112" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#00D2B8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <polygon points="149,54 166,68 156,90 142,90 132,68" fill="#0175C2"/>
+    <polygon points="149,54 166,68 149,82 132,68" fill="#40C4FF"/>
+    <polygon points="149,54 166,68 156,90 149,82" fill="#00D2B8" fill-opacity="0.85"/>
+    <text x="149" y="114" text-anchor="middle" fill="#CCFBF1" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Dart</text>
+  </g>
+
+  <!-- 3. Clean Arch -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+    <rect x="198" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <polygon points="235,54 252,63 235,72 218,63" fill="#54C5F8"/>
+    <polygon points="235,66 252,75 235,84 218,75" fill="#0284C7"/>
+    <polygon points="235,78 252,87 235,96 218,87" fill="#00D2B8"/>
+    <text x="235" y="114" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">Clean Arch</text>
+  </g>
+
+  <!-- 4. Riverpod -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="0.75s" repeatCount="indefinite"/>
+    <rect x="284" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <circle cx="321" cy="73" r="16" fill="#082F49" stroke="#54C5F8" stroke-width="1.5"/>
+    <polygon points="323,62 314,74 321,74 319,84 328,72 321,72" fill="#54C5F8"/>
+    <text x="321" y="114" text-anchor="middle" fill="#BAE6FD" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Riverpod</text>
+  </g>
+
+  <!-- 5. Firebase -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="1s" repeatCount="indefinite"/>
+    <rect x="370" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#FFCA28" stroke-opacity="0.5" stroke-width="1.2"/>
+    <polygon points="400,56 416,84 407,92 396,84" fill="#FFA000"/>
+    <polygon points="414,62 420,84 407,92 403,76" fill="#FFCA28"/>
+    <polygon points="407,67 416,84 407,92 396,84" fill="#F57C00" fill-opacity="0.55"/>
+    <text x="407" y="114" text-anchor="middle" fill="#FEF08A" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Firebase</text>
+  </g>
+
+  <!-- 6. Maps -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="1.25s" repeatCount="indefinite"/>
+    <rect x="456" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2"/>
+    <path d="M493 56 C485.8 56 480 61.8 480 69 C480 78.5 493 92 493 92 C493 92 506 78.5 506 69 C506 61.8 500.2 56 493 56 Z" fill="#10B981"/>
+    <circle cx="493" cy="69" r="5" fill="#0D1117"/>
+    <text x="493" y="114" text-anchor="middle" fill="#A7F3D0" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Maps GPS</text>
+  </g>
+
+  <!-- 7. ML Kit OCR -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
+    <rect x="542" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#00D2B8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <path d="M565 65 V58 H572 M586 58 H593 V65 M565 81 V88 H572 M586 88 H593 V81" stroke="#00D2B8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="564" y1="73" x2="594" y2="73" stroke="#54C5F8" stroke-width="2.5">
+      <animate attributeName="y1" values="64;82;64" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="64;82;64" dur="1.8s" repeatCount="indefinite"/>
+    </line>
+    <text x="579" y="114" text-anchor="middle" fill="#CCFBF1" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">ML Kit OCR</text>
+  </g>
+
+  <!-- 8. Gemini AI -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="1.75s" repeatCount="indefinite"/>
+    <rect x="628" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M665 55 C666.5 66 672 71.5 683 73 C672 74.5 666.5 80 665 91 C663.5 80 658 74.5 647 73 C658 71.5 663.5 66 665 55 Z" fill="#60A5FA"/>
+    <circle cx="678" cy="60" r="2.2" fill="#00D2B8"/>
+    <text x="665" y="114" text-anchor="middle" fill="#DBEAFE" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">Gemini AI</text>
+  </g>
+
+  <!-- 9. Pusher -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="2s" repeatCount="indefinite"/>
+    <rect x="714" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="735" y="59" width="32" height="22" rx="6" fill="#A855F7"/>
+    <polygon points="743,81 738,89 751,81" fill="#A855F7"/>
+    <circle cx="744" cy="70" r="2.2" fill="#FFFFFF"/>
+    <circle cx="751" cy="70" r="2.2" fill="#FFFFFF"/>
+    <circle cx="758" cy="70" r="2.2" fill="#FFFFFF"/>
+    <text x="751" y="114" text-anchor="middle" fill="#E9D5FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">Pusher Chat</text>
+  </g>
+
+  <!-- 10. Security -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="2.8s" begin="2.25s" repeatCount="indefinite"/>
+    <rect x="800" y="42" width="74" height="84" rx="14" fill="#0D1117" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.2"/>
+    <path d="M837 56 L824 61.5 V71 C824 79.5 829.6 87.3 837 89.5 C844.4 87.3 850 79.5 850 71 V61.5 Z" fill="#10B981"/>
+    <path d="M832 73 L835.5 76.5 L842.5 69.5" stroke="#052E16" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="837" y="114" text-anchor="middle" fill="#A7F3D0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">Secure App</text>
+  </g>
+</svg>

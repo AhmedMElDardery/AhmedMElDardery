@@ -26,7 +26,7 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### About Me
+### 👨‍💻 About Me
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-about.svg?v=1" alt="About Ahmed M. ElDardery — Flutter Developer Overview" width="100%" />
@@ -48,7 +48,7 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### Flutter Hot Reload, Orbit & Clean Architecture
+### ⚡ Flutter Hot Reload, Orbit & Clean Architecture
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-hotreload.svg?v=1" alt="Flutter IDE and Live Hot Reload Widget Tree" width="100%" />
@@ -76,7 +76,13 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### Tech Stack & Flutter Ecosystem
+### 🛠️ Tech Stack, Icons & Flutter Ecosystem
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-icons-dock.svg?v=1" alt="Animated Flutter & Mobile Icon Wave Dock" width="100%" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-skills.svg?v=1" alt="Flutter & Dart Engineering Matrix" width="100%" />
@@ -85,7 +91,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,sqlite,react,redux,nodejs,figma,html,css,js,python" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,gcp,sqlite,postman,androidstudio,vscode,figma,git,github,githubactions,gradle,ai,react,redux,nodejs,html,css,js,python,md&perline=11" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -126,6 +132,16 @@
 ![Secure Storage](https://img.shields.io/badge/Flutter_Secure_Storage-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzEwQjk4MSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNTlMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D)
 ![OneSignal](https://img.shields.io/badge/OneSignal_%26_Notifications-E54B4D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyMmEyIDIgMCAwIDAgMi0yaC00YTIgMiAwIDAgMCAyIDJ6bTYtNnYtNWMwLTMuMDctMS42NC01LjY0LTQuNS02LjMyVjRhMS41IDEuNSAwIDAgMC0zIDB2LjY4QzcuNjMgNS4zNiA2IDcuOTIgNiAxMXY1bC0yIDJ2MWgxNnYtMWwtMi0yeiIvPjwvc3ZnPg%3D%3D)
 
+**Tools, Design & Workflow**
+<br/>
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNy41IDIgOS4yIDkuNiA0LjMgNiAyIDcuMnY5LjZsMi4zIDEuMiA0LjktMy42IDguMyA3LjYgNC41LTIuMlY0LjJMMTcuNSAyem0wIDUuNXY5bC01LjItNC41IDUuMi00LjV6Ii8%2BPC9zdmc%2B)
+![Figma](https://img.shields.io/badge/Figma_UI%2FUX-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON_%26_Async-0F172A?style=for-the-badge&logo=json&logoColor=54C5F8)
+
 **Security & App Performance**
 <br/>
 ![Encrypted Token Vault](https://img.shields.io/badge/Encrypted_Token_Storage-052E16?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzEwQjk4MSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNTlMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D)
@@ -140,7 +156,7 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### MediNear Live Feature Showcase & Projects
+### 📱 MediNear Live Feature Showcase & Projects
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-showcase.svg?v=1" alt="MediNear Animated 3-Screen Flutter Feature Showcase" width="100%" />
@@ -187,7 +203,7 @@
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-divider.svg?v=1" width="100%" alt="" />
 </div>
 
-### Flutter Doctor & Contribution Snake
+### 🩺 Flutter Doctor & Contribution Snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-doctor.svg?v=1" alt="Flutter Doctor Profile Diagnostics and Highlights" width="100%" />
