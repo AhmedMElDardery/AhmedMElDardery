@@ -212,7 +212,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-snake-banner.svg?v=1" alt="GitHub Contribution Snake Arena" width="100%" />
+  <img src="https://raw.githubusercontent.com/AhmedMElDardery/AhmedMElDardery/main/assets/flutter-multi-snakes.svg?v=1" alt="Multi-Snake Animated Flutter Arcade Matrix" width="100%" />
 </div>
 
 <br/>
