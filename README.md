@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/ATS_Printable_CV-0175C2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="ATS Printable CV"/>
   </a>
   <a href="https://linkedin.com/in/a-m-eldardery-2a7aa33a3">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/>
   </a>
   <a href="mailto:ahmedeldarderiamed@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=54C5F8" alt="Email"/>
@@ -75,7 +75,7 @@ class AhmedElDardery extends FlutterDeveloper {
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=54C5F8)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Material 3](https://img.shields.io/badge/Material_3-1E293B?style=for-the-badge&logo=materialdesign&logoColor=54C5F8)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0F172A?style=for-the-badge&logo=layers&logoColor=00D2B8)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRDJCOCI%2BPHBhdGggZD0iTTEyIDIgMiA3bDEwIDUgMTAtNS0xMC01em0wIDlMMiAxNmwxMCA1IDEwLTUtMTAtNXptMCA0LjJMNC45IDExLjcgMiAxM2wxMCA1IDEwLTUtMi45LTEuM0wxMiAxNS4yeiIvPjwvc3ZnPg%3D%3D)
 ![Feature-First](https://img.shields.io/badge/Feature--First-0F172A?style=for-the-badge)
 
 **State Management, DI & Routing**
@@ -102,7 +102,7 @@ class AhmedElDardery extends FlutterDeveloper {
 ![Hive](https://img.shields.io/badge/Hive_DB-0F172A?style=for-the-badge)
 ![Sqflite](https://img.shields.io/badge/SQL_%2F_Sqflite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Secure Storage](https://img.shields.io/badge/Flutter_Secure_Storage-0F172A?style=for-the-badge)
-![OneSignal](https://img.shields.io/badge/OneSignal_%26_Notifications-E54B4D?style=for-the-badge&logo=onesignal&logoColor=white)
+![OneSignal](https://img.shields.io/badge/OneSignal_%26_Notifications-E54B4D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyMmEyIDIgMCAwIDAgMi0yaC00YTIgMiAwIDAgMCAyIDJ6bTYtNnYtNWMwLTMuMDctMS42NC01LjY0LTQuNS02LjMyVjRhMS41IDEuNSAwIDAgMC0zIDB2LjY4QzcuNjMgNS4zNiA2IDcuOTIgNiAxMXY1bC0yIDJ2MWgxNnYtMWwtMi0yeiIvPjwvc3ZnPg%3D%3D)
 
 </div>
 

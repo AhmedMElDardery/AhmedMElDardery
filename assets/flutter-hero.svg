@@ -95,8 +95,8 @@
     </rect>
 
     <!-- Subtitle -->
-    <text x="44" y="144" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="600">
-      <tspan fill="#54C5F8">Flutter &amp; Dart Developer</tspan>  ·  Clean Architecture  ·  AI-Powered Apps
+    <text x="44" y="144" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="600">
+      <tspan fill="#54C5F8">Flutter &amp; Dart Developer</tspan>  ·  Clean Architecture  ·  AI Apps
     </text>
 
     <!-- Quick Highlights Pills -->
@@ -119,11 +119,8 @@
 
     <!-- Terminal Footer Line -->
     <text x="44" y="218" fill="#94A3B8" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600">
-      <tspan fill="#00D2B8">$</tspan> flutter build apk --release  <tspan fill="#54C5F8">// MediNear Team Lead</tspan>
+      <tspan fill="#00D2B8">$</tspan> flutter build apk --release  <tspan fill="#54C5F8">// MediNear Team Lead</tspan> <tspan fill="#54C5F8">&#x258A;<animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></tspan>
     </text>
-    <rect x="422" y="206" width="8" height="14" rx="1.5" fill="#54C5F8">
-      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-    </rect>
 
     <!-- Right Side: Animated Flutter & Dart Orbital Graphic -->
     <g>
